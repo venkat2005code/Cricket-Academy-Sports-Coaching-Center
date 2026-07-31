@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Willow Cricket Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+    <div class="dash-wrapper">
+        
+        <!-- Sticky Header -->
+        <header class="dash-header">
+            <div class="header-left">
+                <button id="menu-toggle" class="menu-toggle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="2" x2="12" y2="22"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"></path>
+                        <path d="M12 2a15.3 15.3 0 0 0-4 10 15.3 15.3 0 0 0 4 10"></path>
+                    </svg>
+                    <span><span><span style="color: var(--accent-color);">W</span>illow</span> Admin</span>
+                </a>
+            </div>
+            
+            <div class="header-center">
+                <div class="search-bar">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" placeholder="Search students, coaches, reports...">
+                </div>
+            </div>
+
+            <div class="header-right">
+                <button id="theme-toggle" class="toggle-btn" aria-label="Toggle Theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+                <button id="lang-toggle" class="toggle-btn" aria-label="Toggle Direction">LTR</button>
+                <button class="icon-btn" title="System Notifications">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                    <span class="badge" style="background-color: var(--accent-color);">12</span>
+                </button>
+                <div style="width: 35px; height: 35px; border-radius: 50%; background-color: var(--heading-color); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; cursor: pointer;">MG</div>
+            </div>
+        </header>
+
+        <!-- Fixed Collapsible Sidebar -->
+        <aside class="dash-sidebar">
+            <nav class="dash-nav">
+                <ul>
+                    <li><a href="#admin-overview" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg> Overview</a></li>
+                    <li><a href="#management"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg> Directory</a></li>
+                    <li><a href="#training"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg> Training</a></li>
+                    <li><a href="#matches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> Matches</a></li>
+                    <li><a href="#operations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg> Operations</a></li>
+                    <li><a href="#reports"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> Settings</a></li>
+                </ul>
+                <div style="margin-top: auto; padding: 0 25px; margin-bottom: 20px;">
+                    <a href="index.html" style="color: #e53e3e; text-decoration: none; font-weight: 500; display: flex; align-items: center; gap: 10px;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+                        Logout
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dash-main">
+            <div class="breadcrumbs">
+                Home <span>/</span> Academy Admin <span>/</span> <strong>Dashboard</strong>
+            </div>
+
+            <!-- Section 1: Dashboard Overview -->
+            <section id="admin-overview" class="dash-section">
+                <h2 class="section-title">Academy KPIs</h2>
+                <div class="grid-cards">
+                    <div class="card stat-card">
+                        <div class="stat-title">Total Students</div>
+                        <div class="stat-value">342</div>
+                        <div style="color: var(--accent-color); font-size: 0.8rem; margin-top: 5px;">+12 this month</div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="stat-title">Active Batches</div>
+                        <div class="stat-value">14</div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="stat-title">Today's Attendance</div>
+                        <div class="stat-value">89%</div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="stat-title">Monthly Revenue</div>
+                        <div class="stat-value">$18.5k</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Student & Coach Management -->
+            <section id="management" class="dash-section">
+                <h2 class="section-title">Directory Management</h2>
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Recent Enrollments</h3>
+                        <button style="padding: 8px 15px; background-color: var(--heading-color); color: white; border: none; border-radius: 4px; cursor: pointer;">Add Student</button>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Age Group</th>
+                                <th>Assigned Batch</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Rahul Sharma</td>
+                                <td>U-16</td>
+                                <td>Elite Pace</td>
+                                <td><span style="color: var(--accent-color); font-weight: bold;">Active</span></td>
+                                <td><a href="#" style="color: #3182ce;">Edit</a></td>
+                            </tr>
+                            <tr>
+                                <td>Liam Smith</td>
+                                <td>Senior</td>
+                                <td>T20 Squad</td>
+                                <td><span style="color: var(--accent-color); font-weight: bold;">Active</span></td>
+                                <td><a href="#" style="color: #3182ce;">Edit</a></td>
+                            </tr>
+                            <tr>
+                                <td>Aryan Patel</td>
+                                <td>U-12</td>
+                                <td>Junior Basic</td>
+                                <td><span style="color: #d69e2e; font-weight: bold;">Pending Fee</span></td>
+                                <td><a href="#" style="color: #3182ce;">Edit</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Section 3: Training & Attendance -->
+            <section id="training" class="dash-section">
+                <h2 class="section-title">Operations & Scheduling</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Ground Allocation (Today)</h3>
+                        </div>
+                        <ul style="list-style: none;">
+                            <li style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border-color);">
+                                <div>
+                                    <strong style="display: block;">Main Ground</strong>
+                                    <span style="color: var(--text-muted); font-size: 0.85rem;">14:00 - 18:00</span>
+                                </div>
+                                <div style="text-align: right;">
+                                    <strong>Match Sim (Senior)</strong><br>
+                                    <span style="color: var(--text-muted); font-size: 0.85rem;">Coach: D. Warner</span>
+                                </div>
+                            </li>
+                            <li style="display: flex; justify-content: space-between; padding: 12px 0;">
+                                <div>
+                                    <strong style="display: block;">Nets 1-4</strong>
+                                    <span style="color: var(--text-muted); font-size: 0.85rem;">16:00 - 20:00</span>
+                                </div>
+                                <div style="text-align: right;">
+                                    <strong>Pace Bowling Clinic</strong><br>
+                                    <span style="color: var(--text-muted); font-size: 0.85rem;">Coach: J. Anderson</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card" style="background-color: rgba(56, 176, 0, 0.05); border: 1px dashed var(--accent-color);">
+                        <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; text-align: center;">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--accent-color); margin-bottom: 10px;"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
+                            <h3>Mark Bulk Attendance</h3>
+                            <p style="color: var(--text-muted); margin-bottom: 15px; font-size: 0.9rem;">Quickly mark attendance for all active evening batches.</p>
+                            <button class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Record Now</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Matches & Performance -->
+            <section id="matches" class="dash-section">
+                <h2 class="section-title">Tournaments & Trials</h2>
+                <!-- Kanban Style Layout for Match Admin -->
+                <div class="grid-cards" style="align-items: start;">
+                    <div class="card" style="background: var(--bg-color);">
+                        <h4 style="margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid var(--border-color);">Upcoming Trials</h4>
+                        <div style="background: var(--surface-color); padding: 15px; border-radius: 8px; margin-bottom: 10px; border: 1px solid var(--border-color);">
+                            <strong>State U-16 Trials</strong>
+                            <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 5px;">45 Players Registered</div>
+                        </div>
+                        <button style="width: 100%; padding: 10px; background: none; border: 1px dashed var(--text-muted); color: var(--text-muted); border-radius: 8px; cursor: pointer;">+ Create Trial</button>
+                    </div>
+                    
+                    <div class="card" style="background: var(--bg-color);">
+                        <h4 style="margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #3182ce;">Scheduled Matches</h4>
+                        <div style="background: var(--surface-color); padding: 15px; border-radius: 8px; margin-bottom: 10px; border: 1px solid var(--border-color);">
+                            <strong>T20 vs Lions Club</strong>
+                            <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 5px;">Aug 20 • Main Ground</div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" style="background: var(--bg-color);">
+                        <h4 style="margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid var(--accent-color);">Team Selection</h4>
+                        <div style="background: var(--surface-color); padding: 15px; border-radius: 8px; margin-bottom: 10px; border: 1px solid var(--border-color);">
+                            <strong>Senior A Squad</strong>
+                            <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 5px;">15/15 Selected - Pending Approval</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 5: Academy Operations -->
+            <section id="operations" class="dash-section">
+                <h2 class="section-title">Academy Operations</h2>
+                <div class="grid-cards">
+                    <div class="card" style="text-align: center; cursor: pointer; transition: background 0.3s;">
+                        <h3>Fee Collection</h3>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 10px;">12 Invoices Overdue</p>
+                    </div>
+                    <div class="card" style="text-align: center; cursor: pointer;">
+                        <h3>Inventory</h3>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 10px;">25 Cricket Balls Remaining</p>
+                    </div>
+                    <div class="card" style="text-align: center; cursor: pointer;">
+                        <h3>Announcements</h3>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 10px;">Send SMS/Email to Parents</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 6: Reports & Settings -->
+            <section id="reports" class="dash-section">
+                <h2 class="section-title">Reports & System</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Generate Reports</h3>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 10px;">
+                            <button style="padding: 12px; text-align: left; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 8px;"><rect x="18" y="3" width="4" height="18"></rect><rect x="10" y="8" width="4" height="13"></rect><rect x="2" y="13" width="4" height="8"></rect></svg> Monthly Financial Report</button>
+                            <button style="padding: 12px; text-align: left; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 8px;"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg> Player Performance Analytics</button>
+                            <button style="padding: 12px; text-align: left; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 8px;"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg> Batch Attendance Logs</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Academy Settings</h3>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 15px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span>Public Registration</span>
+                                <label style="display: inline-block; width: 40px; height: 20px; background: var(--accent-color); border-radius: 10px; position: relative;">
+                                    <span style="position: absolute; width: 16px; height: 16px; background: white; border-radius: 50%; top: 2px; right: 2px;"></span>
+                                </label>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span>Auto-SMS for Absentees</span>
+                                <label style="display: inline-block; width: 40px; height: 20px; background: var(--border-color); border-radius: 10px; position: relative;">
+                                    <span style="position: absolute; width: 16px; height: 16px; background: white; border-radius: 50%; top: 2px; left: 2px;"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Floating Actions -->
+    <div class="fab-container">
+        <!-- Back to top -->
+        <button id="back-to-top" class="fab fab-secondary back-to-top" title="Back to Top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </button>
+        <!-- Floating Help Button -->
+        <button class="fab" title="Help / Support">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+        </button>
+    </div>
+
+    <!-- External scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
