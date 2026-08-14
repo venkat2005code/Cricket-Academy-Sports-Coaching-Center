@@ -7,6 +7,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Willow Cricket Academy</title>
     <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Full Height Hero Fix */
+    .hero {
+      min-height: calc(100vh - 80px) !important;
+      display: flex !important;
+      background-size: cover !important;
+      background-position: center !important;
+      background-repeat: no-repeat !important;
+      align-items: center !important;
+    }
+    .hero > .container {
+      width: 100%;
+    }
+  </style>
 </head>
 <body>
 
@@ -77,12 +92,12 @@
         <div class="container hero-content">
             <h1>Master Your <span>Game</span></h1>
             <p>Join the most elite cricket coaching academy. World-class facilities, professional coaches, and a proven track record of creating champions.</p>
-            <a href="#" class="btn btn-primary">Join the Academy</a>
+            <a href="#programs" class="btn btn-primary">Explore Our Programs</a>
         </div>
     </section>
 
     <!-- Programs by Age Group -->
-    <section class="section">
+    <section class="section" id="programs">
         <div class="container">
             <div class="section-header">
                 <h2>Training Programs</h2>
@@ -90,21 +105,24 @@
             </div>
             <div class="grid-3">
                 <div class="card">
-                    <div class="card-content">
+                    <div class="card-content" style="display: flex; flex-direction: column; height: 100%;">
                         <h3 class="card-title">Junior Stars (U-12)</h3>
-                        <p>Focus on fundamentals, hand-eye coordination, and basic batting/bowling techniques in a fun environment.</p>
+                        <p style="flex-grow: 1;">Focus on fundamentals, hand-eye coordination, and basic batting/bowling techniques in a fun environment.</p>
+                        <a href="services.html" class="btn" style="margin-top: 15px; background: transparent; border: 1px solid var(--border-color); color: var(--text-color); width: 100%; text-align: center;">Learn More</a>
                     </div>
                 </div>
                 <div class="card">
-                    <div class="card-content">
+                    <div class="card-content" style="display: flex; flex-direction: column; height: 100%;">
                         <h3 class="card-title">Youth Development (U-16)</h3>
-                        <p>Advanced skill building, match scenarios, physical conditioning, and mental toughness training.</p>
+                        <p style="flex-grow: 1;">Advanced skill building, match scenarios, physical conditioning, and mental toughness training.</p>
+                        <a href="services.html" class="btn" style="margin-top: 15px; background: transparent; border: 1px solid var(--border-color); color: var(--text-color); width: 100%; text-align: center;">Learn More</a>
                     </div>
                 </div>
                 <div class="card">
-                    <div class="card-content">
+                    <div class="card-content" style="display: flex; flex-direction: column; height: 100%;">
                         <h3 class="card-title">Senior Pro (16+)</h3>
-                        <p>High-performance coaching, specialized techniques, video analysis, and competitive match preparation.</p>
+                        <p style="flex-grow: 1;">High-performance coaching, specialized techniques, video analysis, and competitive match preparation.</p>
+                        <a href="services.html" class="btn" style="margin-top: 15px; background: transparent; border: 1px solid var(--border-color); color: var(--text-color); width: 100%; text-align: center;">Learn More</a>
                     </div>
                 </div>
             </div>
@@ -145,6 +163,9 @@
                     </div>
                 </div>
             </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="coaches.html" class="btn btn-primary">Meet All Coaches</a>
+            </div>
         </div>
     </section>
 
@@ -153,16 +174,42 @@
         <div class="container">
             <div class="section-header">
                 <h2>World Class Facilities</h2>
-                <p>Train in our state-of-the-art indoor and outdoor nets equipped with the latest bowling machines.</p>
+                <p>Train in our state-of-the-art indoor and outdoor nets equipped with the latest technology.</p>
             </div>
-            <div class="card">
-                <img src="images/services/services_net_practice.png" alt="Indoor Nets" style="width: 100%; height: 500px; object-fit: cover; border-radius: 12px;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: center;">
+                <div class="card">
+                    <img src="images/services/services_net_practice.png" alt="Indoor Nets" style="width: 100%; height: 400px; object-fit: cover; border-radius: 12px;">
+                </div>
+                <div>
+                    <h3 style="font-size: 2rem; color: var(--heading-color); margin-bottom: 20px;">Train Like a Pro</h3>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.7; margin-bottom: 20px;">Our facilities are designed to mirror international standards. From high-speed bowling machines to comprehensive video analysis bays, we provide everything needed to thrive in modern cricket.</p>
+                    <ul style="list-style: none; color: var(--text-color); margin-bottom: 30px;">
+                        <li style="margin-bottom: 10px;">✓ 8 Indoor Astroturf Nets</li>
+                        <li style="margin-bottom: 10px;">✓ 4 BOLA Bowling Machines</li>
+                        <li style="margin-bottom: 10px;">✓ PitchVision Analysis System</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-primary">Discover Our Facilities</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('images/pricing/cricket_pricing_bg.jpg'); background-position: center; background-size: cover; background-attachment: fixed; color: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 style="color: white;">Clear & Flexible Pricing</h2>
+                <p style="color: #cbd5e0;">From group academy packages to specialized 1-on-1 sessions, choose the plan that suits your goals.</p>
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center; text-align: center; max-width: 700px; margin: 0 auto;">
+                <p style="color: #cbd5e0; font-size: 1.1rem; margin-bottom: 30px; line-height: 1.7;">We offer transparent pricing models starting at $50/session for personal coaching, and comprehensive monthly group packages for all age levels. Corporate events and facility rentals are also available.</p>
+                <a href="pricing.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 12px 30px;">View Pricing Details</a>
             </div>
         </div>
     </section>
 
     <!-- Testimonials Section -->
-    <section class="section" style="background-color: var(--surface-color);">
+    <section class="section">
         <div class="container">
             <div class="section-header">
                 <h2>What Our Students Say</h2>
@@ -230,8 +277,14 @@
     <section class="section" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; text-align: center;">
         <div class="container">
             <h2 style="font-size: 2.5rem; margin-bottom: 20px; color: white;">Ready to Take the Next Step?</h2>
-            <p style="font-size: 1.1rem; color: #cbd5e0; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">Join our newsletter to receive weekly training tips, academy news, and exclusive discounts on coaching camps.</p>
-            <form class="newsletter-form">
+            <p style="font-size: 1.1rem; color: #cbd5e0; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto;">Join our academy today, or subscribe to our newsletter for weekly training tips and exclusive discounts.</p>
+            
+            <div style="display: flex; justify-content: center; gap: 20px; margin-bottom: 50px; flex-wrap: wrap;">
+                <a href="contact.html" class="btn" style="background: white; color: var(--primary-color); font-weight: bold; padding: 12px 30px; font-size: 1.1rem;">Contact Us</a>
+                <a href="pricing.html" class="btn" style="background: transparent; border: 2px solid white; color: white; font-weight: bold; padding: 12px 30px; font-size: 1.1rem;">Enroll Now</a>
+            </div>
+            
+            <form class="newsletter-form" style="max-width: 500px; margin: 0 auto;">
                 <input type="email" placeholder="Enter your email address" style="flex: 1; padding: 15px 20px; border-radius: 30px; border: none; outline: none; font-size: 1rem;" required>
                 <button type="submit" class="btn btn-primary" style="border-radius: 30px; border: none;">Subscribe</button>
             </form>

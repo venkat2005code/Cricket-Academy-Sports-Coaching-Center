@@ -208,11 +208,6 @@ header {
   color: var(--accent-color);
 }
 
-#lang-toggle {
-  width: auto;
-  padding: 0 12px;
-  border-radius: 20px;
-}
 
 /* Hero Section */
 .hero {
