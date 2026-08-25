@@ -49,13 +49,61 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // --- Mobile Menu Toggle ---
+    // --- Mobile Menu Toggle & Actions Reflow ---
     const hamburgerBtn = document.querySelector('.hamburger');
     const navLinks = document.querySelector('.nav-links');
+    const navActions = document.querySelector('.nav-actions');
     
     if (hamburgerBtn && navLinks) {
         hamburgerBtn.addEventListener('click', () => {
             navLinks.classList.toggle('active');
+            if (navLinks.classList.contains('active')) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = '';
+            }
         });
+
+        const handleResize = () => {
+            if (window.innerWidth <= 768) {
+                if (navActions && navLinks && !navLinks.querySelector('.mobile-actions-container')) {
+                    const mobileContainer = document.createElement('li');
+                    mobileContainer.className = 'mobile-actions-container';
+                    mobileContainer.style.display = 'flex';
+                    mobileContainer.style.gap = '15px';
+                    mobileContainer.style.padding = '15px 0 0 0';
+                    mobileContainer.style.flexWrap = 'wrap';
+                    mobileContainer.style.alignItems = 'center';
+                    mobileContainer.style.width = '100%';
+                    mobileContainer.style.borderTop = '1px solid var(--border-color)';
+                    mobileContainer.style.marginTop = '10px';
+                    
+                    // Move all children of navActions to mobileContainer, except the hamburger
+                    Array.from(navActions.children).forEach(child => {
+                        if (!child.classList.contains('hamburger')) {
+                            mobileContainer.appendChild(child);
+                        }
+                    });
+                    navLinks.appendChild(mobileContainer);
+                }
+            } else {
+                if (navActions && navLinks) {
+                    // Always close menu and unlock scroll when switching to desktop
+                    navLinks.classList.remove('active');
+                    document.body.style.overflow = '';
+                    
+                    const mobileContainer = navLinks.querySelector('.mobile-actions-container');
+                    if (mobileContainer) {
+                        Array.from(mobileContainer.children).forEach(child => {
+                            navActions.appendChild(child);
+                        });
+                        mobileContainer.remove();
+                    }
+                }
+            }
+        };
+
+        window.addEventListener('resize', handleResize);
+        handleResize(); // Initial check
     }
 });

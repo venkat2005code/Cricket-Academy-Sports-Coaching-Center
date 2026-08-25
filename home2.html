@@ -81,28 +81,27 @@
 </head>
 <body>
 
-    <!-- Header Navigation (Same as index.html but links updated) -->
     <header>
         <div class="container nav-container">
-            <a href="index.html" class="logo" style="text-decoration: none;">
+            <a href="index.html" class="logo">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"></circle>
                     <line x1="12" y1="2" x2="12" y2="22"></line>
                     <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"></path>
                     <path d="M12 2a15.3 15.3 0 0 0-4 10 15.3 15.3 0 0 0 4 10"></path>
                 </svg>
-                <span><span style="color: var(--accent-color);">W</span>illow</span>
+                <span><span class="text-accent">W</span>illow</span>
             </a>
 
             <nav>
                 <ul class="nav-links">
                     <li class="nav-item">
-                        <a href="#" style="color: var(--accent-color);">Home 
+                        <a href="#" class="text-accent">Home 
                             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
                         </a>
                         <ul class="dropdown-menu">
                             <li class="dropdown-item"><a href="index.html">Home 1</a></li>
-                            <li class="dropdown-item"><a href="home2.html" style="color: var(--accent-color);">Home 2</a></li>
+                            <li class="dropdown-item"><a href="home2.html" class="text-accent">Home 2</a></li>
                         </ul>
                     </li>
                     <li class="nav-item"><a href="about.html">About</a></li>
@@ -135,24 +134,23 @@
                 <button id="theme-toggle" class="toggle-btn" aria-label="Toggle Theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
                 <button id="lang-toggle" class="toggle-btn" aria-label="Toggle Direction">LTR</button>
             
-                <a href="login.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem; text-decoration: none; border-radius: 20px; display: flex; align-items: center; justify-content: center;">Sign In</a>
+                <a href="login.html" class="btn btn-primary">Sign In</a>
             </div>
         </div>
     </header>
 
     <!-- Alternative Hero Section (Split Layout) -->
-    <section class="hero-home2">
-        <div class="container hero-split">
+    <section class="hero-home2 pad-lg">
+        <div class="container hero-split text-center">
             <div class="hero-text">
-                <div style="text-transform: uppercase; letter-spacing: 2px; color: var(--accent-color); font-weight: 700; margin-bottom: 15px;">Transform Your Game</div>
+                <div class="text-uppercase text-accent fw-bold mb-2">Transform Your Game</div>
                 <h1>The Ultimate Cricket <br>Coaching Experience</h1>
                 <p>State-of-the-art facilities combined with elite coaching methodologies to nurture the next generation of cricketing legends.</p>
-                <div class="hero-buttons" style="display: flex; gap: 15px; justify-content: center;">
+                <div class="hero-buttons d-flex justify-center gap-md">
                     <a href="#" class="btn btn-primary">Enroll Now</a>
-                    <a href="#" class="btn" style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(5px); border: 2px solid #ffffff; color: #ffffff;">Watch Video</a>
+                    <a href="#" class="btn border-white text-white">Watch Video</a>
                 </div>
             </div>
-
         </div>
     </section>
 
@@ -179,34 +177,34 @@
     </section>
 
     <!-- Programs (Grid layout difference) -->
-    <section class="section" style="background-color: var(--surface-color);">
+    <section class="section bg-surface">
         <div class="container">
             <div class="section-header">
                 <h2>Our Elite Programs</h2>
                 <p>Comprehensive training modules tailored for specific skill development.</p>
             </div>
             <div class="grid-3">
-                <div class="card" style="text-align: center; padding: 40px 20px;">
-                    <div style="width: 80px; height: 80px; background: rgba(56, 176, 0, 0.1); color: var(--accent-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                <div class="card text-center pad-md shadow-hover">
+                    <div class="bg-surface radius-full d-flex align-center justify-center mb-3 text-accent" style="width: 80px; height: 80px; margin: 0 auto;">
                         <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
                     </div>
                     <h3 class="card-title">Professional Batting</h3>
-                    <p style="color: var(--text-muted);">Masterclass in footwork, shot selection, and match awareness.</p>
+                    <p class="text-muted">Masterclass in footwork, shot selection, and match awareness.</p>
                 </div>
-                <div class="card" style="text-align: center; padding: 40px 20px; border: 2px solid var(--accent-color); transform: translateY(-10px); box-shadow: 0 15px 30px rgba(56, 176, 0, 0.1); overflow: visible;">
-                    <div style="background: var(--accent-color); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; position: absolute; top: -15px; left: 50%; transform: translateX(-50%);">Most Popular</div>
-                    <div style="width: 80px; height: 80px; background: rgba(56, 176, 0, 0.1); color: var(--accent-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                <div class="card text-center pad-md border-accent shadow-hover" style="overflow: visible;">
+                    <div class="bg-accent text-white" style="padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; position: absolute; top: -15px; left: 50%; transform: translateX(-50%);">Most Popular</div>
+                    <div class="bg-surface radius-full d-flex align-center justify-center mb-3 text-accent" style="width: 80px; height: 80px; margin: 0 auto;">
                         <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
                     </div>
                     <h3 class="card-title">Pace & Spin Clinic</h3>
-                    <p style="color: var(--text-muted);">Advanced biomechanics and variation mastery for bowlers.</p>
+                    <p class="text-muted">Advanced biomechanics and variation mastery for bowlers.</p>
                 </div>
-                <div class="card" style="text-align: center; padding: 40px 20px;">
-                    <div style="width: 80px; height: 80px; background: rgba(56, 176, 0, 0.1); color: var(--accent-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                <div class="card text-center pad-md shadow-hover">
+                    <div class="bg-surface radius-full d-flex align-center justify-center mb-3 text-accent" style="width: 80px; height: 80px; margin: 0 auto;">
                         <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
                     </div>
                     <h3 class="card-title">One-on-One Sessions</h3>
-                    <p style="color: var(--text-muted);">Highly personalized training with our top international coaches.</p>
+                    <p class="text-muted">Highly personalized training with our top international coaches.</p>
                 </div>
             </div>
         </div>
@@ -229,7 +227,7 @@
     </section>
 
     <!-- Latest News -->
-    <section class="section" style="background-color: var(--surface-color);">
+    <section class="section bg-surface">
         <div class="container">
             <div class="section-header">
                 <h2>Latest Academy News</h2>
@@ -239,31 +237,31 @@
                 <!-- News 1 -->
                 <div class="card" style="overflow: hidden;">
                     <div style="aspect-ratio: 16 / 9; background: url('images/index/hero_cover_drive.png') center/cover;"></div>
-                    <div style="padding: 25px;">
-                        <span style="color: var(--accent-color); font-size: 0.85rem; font-weight: bold;">TOURNAMENT</span>
-                        <h3 style="margin: 10px 0; color: var(--heading-color);">U-16 Team Wins Regional Cup</h3>
-                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 15px;">Our boys put on a stellar performance to defeat the defending champions by 4 wickets.</p>
-                        <a href="#" style="color: var(--accent-color); font-weight: 500; text-decoration: none; display: flex; align-items: center; gap: 5px;">Read More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+                    <div class="pad-sm">
+                        <span class="text-accent fw-bold" style="font-size: 0.85rem;">TOURNAMENT</span>
+                        <h3 class="mb-1 mt-1">U-16 Team Wins Regional Cup</h3>
+                        <p class="text-muted mb-2" style="font-size: 0.95rem;">Our boys put on a stellar performance to defeat the defending champions by 4 wickets.</p>
+                        <a href="#" class="text-accent fw-semibold d-flex align-center gap-sm">Read More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
                     </div>
                 </div>
                 <!-- News 2 -->
                 <div class="card" style="overflow: hidden;">
                     <div style="aspect-ratio: 16 / 9; background: url('images/coaches/fast_bowling_coach.jpeg') top/cover;"></div>
-                    <div style="padding: 25px;">
-                        <span style="color: var(--accent-color); font-size: 0.85rem; font-weight: bold;">ANNOUNCEMENT</span>
-                        <h3 style="margin: 10px 0; color: var(--heading-color);">New Fast Bowling Coach Joins</h3>
-                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 15px;">We are thrilled to welcome Michael Trent to our expert coaching panel.</p>
-                        <a href="#" style="color: var(--accent-color); font-weight: 500; text-decoration: none; display: flex; align-items: center; gap: 5px;">Read More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+                    <div class="pad-sm">
+                        <span class="text-accent fw-bold" style="font-size: 0.85rem;">ANNOUNCEMENT</span>
+                        <h3 class="mb-1 mt-1">New Fast Bowling Coach Joins</h3>
+                        <p class="text-muted mb-2" style="font-size: 0.95rem;">We are thrilled to welcome Michael Trent to our expert coaching panel.</p>
+                        <a href="#" class="text-accent fw-semibold d-flex align-center gap-sm">Read More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
                     </div>
                 </div>
                 <!-- News 3 -->
                 <div class="card" style="overflow: hidden;">
                     <div style="aspect-ratio: 16 / 9; background: url('images/home2/facility_upgrades.jpeg') center/cover;"></div>
-                    <div style="padding: 25px;">
-                        <span style="color: var(--accent-color); font-size: 0.85rem; font-weight: bold;">FACILITY</span>
-                        <h3 style="margin: 10px 0; color: var(--heading-color);">Indoor Nets Upgraded</h3>
-                        <p style="color: var(--text-color); font-size: 0.95rem; margin-bottom: 15px;">Our state-of-the-art indoor training facility has been fully renovated with new turf...</p>
-                        <a href="#" style="color: var(--accent-color); font-weight: 500; text-decoration: none; display: flex; align-items: center; gap: 5px;">Read More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+                    <div class="pad-sm">
+                        <span class="text-accent fw-bold" style="font-size: 0.85rem;">FACILITY</span>
+                        <h3 class="mb-1 mt-1">Indoor Nets Upgraded</h3>
+                        <p class="text-muted mb-2" style="font-size: 0.95rem;">Our state-of-the-art indoor training facility has been fully renovated with new turf...</p>
+                        <a href="#" class="text-accent fw-semibold d-flex align-center gap-sm">Read More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
                     </div>
                 </div>
             </div>
@@ -272,10 +270,10 @@
 
     <!-- Sponsors & Partners -->
     <section class="section">
-        <div class="container" style="text-align: center;">
-            <p style="text-transform: uppercase; letter-spacing: 2px; color: var(--text-muted); margin-bottom: 30px; font-weight: 600;">Our Trusted Partners & Sponsors</p>
-            <div style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 40px; opacity: 0.6;">
-                <div style="font-size: 2rem; font-weight: bold; font-family: var(--font-heading);">SPORTS<span style="color: var(--accent-color);">GEAR</span></div>
+        <div class="container text-center">
+            <p class="text-uppercase text-muted mb-4 fw-semibold">Our Trusted Partners & Sponsors</p>
+            <div class="d-flex justify-center align-center flex-wrap gap-lg" style="opacity: 0.6;">
+                <div style="font-size: 2rem; font-weight: bold; font-family: var(--font-heading);">SPORTS<span class="text-accent">GEAR</span></div>
                 <div style="font-size: 2rem; font-weight: bold; font-family: var(--font-heading);">BAT<span style="color: #e53e3e;">CRAFT</span></div>
                 <div style="font-size: 2rem; font-weight: bold; font-family: var(--font-heading);">FITNESS<span style="color: #3182ce;">PRO</span></div>
                 <div style="font-size: 2rem; font-weight: bold; font-family: var(--font-heading);">LOCAL<span style="color: #fbbf24;">BANK</span></div>
@@ -289,14 +287,14 @@
             <div class="footer-grid">
                 <!-- Brand Info -->
                 <div class="footer-brand">
-                    <a href="index.html" style="text-decoration: none;"><h3 style="display: flex; align-items: center; gap: 10px; color: white;">
+                    <a href="index.html" class="text-white"><h3 class="d-flex align-center gap-sm">
                         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <circle cx="12" cy="12" r="10"></circle>
                             <line x1="12" y1="2" x2="12" y2="22"></line>
                             <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"></path>
                             <path d="M12 2a15.3 15.3 0 0 0-4 10 15.3 15.3 0 0 0 4 10"></path>
                         </svg>
-                        <span><span style="color: var(--accent-color);">W</span>illow</span>
+                        <span><span class="text-accent">W</span>illow</span>
                     </h3></a>
                     <p>Empowering the next generation of cricketers with world-class coaching, state-of-the-art facilities, and mentorship.</p>
                     <div class="social-links">
