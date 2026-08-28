@@ -115,6 +115,47 @@
                 left: 21px;
             }
         }
+
+        /* RTL Support for Timeline */
+        [dir="rtl"] .timeline-container.left {
+            left: auto;
+            right: 0;
+            text-align: left;
+        }
+        [dir="rtl"] .timeline-container.right {
+            left: auto;
+            right: 50%;
+        }
+        [dir="rtl"] .timeline-container::after {
+            right: auto;
+            left: -10px;
+        }
+        [dir="rtl"] .timeline-container.right::after {
+            left: auto;
+            right: -10px;
+        }
+        @media (max-width: 768px) {
+            [dir="rtl"] .timeline::after {
+                left: auto;
+                right: 31px;
+            }
+            [dir="rtl"] .timeline-container {
+                padding-left: 25px;
+                padding-right: 70px;
+            }
+            [dir="rtl"] .timeline-container.left,
+            [dir="rtl"] .timeline-container.right {
+                left: auto;
+                right: 0;
+                text-align: right;
+            }
+            [dir="rtl"] .timeline-container::after,
+            [dir="rtl"] .timeline-container.left::after,
+            [dir="rtl"] .timeline-container.right::after {
+                left: auto;
+                right: 21px;
+            }
+        }
     </style>
 </head>
 <body>

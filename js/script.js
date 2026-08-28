@@ -59,8 +59,10 @@ document.addEventListener('DOMContentLoaded', () => {
             navLinks.classList.toggle('active');
             if (navLinks.classList.contains('active')) {
                 document.body.style.overflow = 'hidden';
+                document.documentElement.style.overflow = 'hidden';
             } else {
                 document.body.style.overflow = '';
+                document.documentElement.style.overflow = '';
             }
         });
 
@@ -91,6 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     // Always close menu and unlock scroll when switching to desktop
                     navLinks.classList.remove('active');
                     document.body.style.overflow = '';
+                    document.documentElement.style.overflow = '';
                     
                     const mobileContainer = navLinks.querySelector('.mobile-actions-container');
                     if (mobileContainer) {

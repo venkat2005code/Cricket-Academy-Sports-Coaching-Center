@@ -710,7 +710,7 @@ select.form-control, select {
 .auth-btn:hover { background-color: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 6px 12px rgba(56, 176, 0, 0.3); }
 .social-login { text-align: center; margin-top: 1.5rem; }
 .social-login p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem; }
-.social-login .btn { border-radius: 10px; border: 1px solid var(--border-color); background: var(--surface-color); padding: 0.5rem; cursor: pointer; transition: all 0.3s ease; }
+.social-login .btn { border-radius: 10px; border: 1px solid var(--border-color); background: var(--surface-color); color: var(--text-color); padding: 0.5rem; cursor: pointer; transition: all 0.3s ease; }
 .social-login .btn:hover { transform: translateY(-2px); background: rgba(0,0,0,0.05); }
 [data-theme="dark"] .social-login .btn:hover { background: rgba(255,255,255,0.05); }
 .auth-footer { margin-top: 2rem; font-size: 0.95rem; }
@@ -766,10 +766,13 @@ select.form-control, select {
     top: 100%;
     left: 0;
     width: 100%;
+    height: calc(100vh - 80px);
+    overflow-y: auto;
     background-color: var(--nav-bg);
     box-shadow: 0 10px 20px rgba(0,0,0,0.1);
     padding: 20px;
     gap: 15px;
+    z-index: 999;
   }
   .nav-links.active {
     display: flex;
